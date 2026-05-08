@@ -1,14 +1,9 @@
 <?php
 
-$conn = mysqli_connect(
-"localhost",
-"root",
-"",
-"hairlab"
-);
+$conn = mysqli_connect("localhost", "root", "", "hairlab");
 
 if(!$conn){
-die("Koneksi gagal");
+    die("Koneksi gagal");
 }
 
 ?>
