@@ -185,7 +185,7 @@ Lihat Layanan →
 
 <div class="hero-image">
 
-<img src="assets/hero.png">
+<img src="img/salon.png">
 
 </div>
 
@@ -226,7 +226,7 @@ Perawatan terbaik dengan hasil elegan dan modern
 
 <div class="overlay"></div>
 
-<img src="assets/layanan1.jpg">
+<img src="img/coloring.png">
 
 <div class="isi-card">
 
@@ -244,7 +244,7 @@ Warna rambut premium dengan hasil modern dan elegan.
 
 <div class="overlay"></div>
 
-<img src="assets/layanan2.jpg">
+<img src="img/creambath.png">
 
 <div class="isi-card">
 
@@ -262,7 +262,7 @@ Perawatan rambut agar lebih sehat dan lembut.
 
 <div class="overlay"></div>
 
-<img src="assets/layanan3.jpg">
+<img src="img/keratin.png">
 
 <div class="isi-card">
 
@@ -280,7 +280,7 @@ Membuat rambut lebih halus dan mudah diatur.
 
 <div class="overlay"></div>
 
-<img src="assets/layanan4.jpg">
+<img src="img/rebonding.png">
 
 <div class="isi-card">
 
@@ -298,7 +298,7 @@ Rambut lurus natural dengan hasil tahan lama.
 
 <div class="overlay"></div>
 
-<img src="assets/layanan5.jpg">
+<img src="img/spa.png">
 
 <div class="isi-card">
 
@@ -316,7 +316,7 @@ Relaksasi rambut dan kulit kepala lebih nyaman.
 
 <div class="overlay"></div>
 
-<img src="assets/layanan6.jpg">
+<img src="img/styling.png">
 
 <div class="isi-card">
 
